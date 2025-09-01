@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kids' Wear - Moonde's Collection</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <img
+              src="moondes_collection_logo.png"
+              alt="Moonde's Collection"
+              class="logo-img"
+            />
+            <span class="logo-text">Moonde's Collection</span>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-desktop">
+            <ul class="nav-list">
+              <li><a href="index.html" class="nav-link">Home</a></li>
+              <li><a href="men.html" class="nav-link">Men's Wear</a></li>
+              <li><a href="women.html" class="nav-link">Women's Wear</a></li>
+              <li>
+                <a href="kids.html" class="nav-link active">Kids' Wear</a>
+              </li>
+              <li>
+                <a href="mens_shoes.html" class="nav-link">Men's Sneakers</a>
+              </li>
+              <li>
+                <a href="womens_heels.html" class="nav-link">Women's Heels</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- User Actions -->
+          <div class="user-actions">
+            <div class="auth-links" id="authLinks">
+              <a href="login.html" class="auth-link">Login</a>
+              <a href="signup.html" class="auth-link">Sign Up</a>
+            </div>
+            <div class="user-welcome" id="userWelcome" style="display: none">
+              <span class="welcome-text"
+                >Welcome, <span id="userName"></span>!</span
+              >
+              <button class="logout-btn" id="logoutBtn">Logout</button>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count" id="cartCount">0</span>
+            </div>
+          </div>
+
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-menu-toggle" id="mobileMenuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+          <ul class="nav-mobile-list">
+            <li><a href="index.html" class="nav-mobile-link">Home</a></li>
+            <li><a href="men.html" class="nav-mobile-link">Men's Wear</a></li>
+            <li>
+              <a href="women.html" class="nav-mobile-link">Women's Wear</a>
+            </li>
+            <li><a href="kids.html" class="nav-mobile-link">Kids' Wear</a></li>
+            <li>
+              <a href="mens_shoes.html" class="nav-mobile-link"
+                >Men's Sneakers</a
+              >
+            </li>
+            <li>
+              <a href="womens_heels.html" class="nav-mobile-link"
+                >Women's Heels</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Kids' Wear</h1>
+        <p class="page-subtitle">Fun and comfortable clothes for children</p>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/KvdXt06cq0K4.jpg"
+                alt="Colorful Kids Set"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Colorful Kids Set</h3>
+              <p class="product-price">$39.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids1", "name": "Colorful Kids Set", "price": 39.99, "image": "upload/search_images/KvdXt06cq0K4.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/4fdnH4ngMqEq.jpg"
+                alt="Trendy Kids Outfit"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Trendy Kids Outfit</h3>
+              <p class="product-price">$45.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids2", "name": "Trendy Kids Outfit", "price": 45.99, "image": "upload/search_images/4fdnH4ngMqEq.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/cCjjPoN85hi4.jpg"
+                alt="Kids Wardrobe"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Kids Wardrobe</h3>
+              <p class="product-price">$55.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids3", "name": "Kids Wardrobe", "price": 55.99, "image": "upload/search_images/cCjjPoN85hi4.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/NBH9h8gpia1k.jpg"
+                alt="Stylish Boy Outfit"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Stylish Boy Outfit</h3>
+              <p class="product-price">$49.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids4", "name": "Stylish Boy Outfit", "price": 49.99, "image": "upload/search_images/NBH9h8gpia1k.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/4MtRdXNyOxC4.jpeg"
+                alt="Cute Kids Fashion"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Cute Kids Fashion</h3>
+              <p class="product-price">$35.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids5", "name": "Cute Kids Fashion", "price": 35.99, "image": "upload/search_images/4MtRdXNyOxC4.jpeg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/YMZAmbIOiHe7.jpeg"
+                alt="Playful Kids Wear"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Playful Kids Wear</h3>
+              <p class="product-price">$29.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids6", "name": "Playful Kids Wear", "price": 29.99, "image": "upload/search_images/YMZAmbIOiHe7.jpeg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/ts9iQhcjm4Cr.jpeg"
+                alt="Comfortable Kids Set"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Comfortable Kids Set</h3>
+              <p class="product-price">$42.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids7", "name": "Comfortable Kids Set", "price": 42.99, "image": "upload/search_images/ts9iQhcjm4Cr.jpeg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/7aT2GqIJNTej.jpeg"
+                alt="Adorable Kids Outfit"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Adorable Kids Outfit</h3>
+              <p class="product-price">$38.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids8", "name": "Adorable Kids Outfit", "price": 38.99, "image": "upload/search_images/7aT2GqIJNTej.jpeg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 9 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/KvdXt06cq0K4.jpg"
+                alt="Fun Kids Collection"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Fun Kids Collection</h3>
+              <p class="product-price">$44.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids9", "name": "Fun Kids Collection", "price": 44.99, "image": "upload/search_images/KvdXt06cq0K4.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 10 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/4fdnH4ngMqEq.jpg"
+                alt="Modern Kids Style"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Modern Kids Style</h3>
+              <p class="product-price">$47.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids10", "name": "Modern Kids Style", "price": 47.99, "image": "upload/search_images/4fdnH4ngMqEq.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 11 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/cCjjPoN85hi4.jpg"
+                alt="Kids Fashion Set"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Kids Fashion Set</h3>
+              <p class="product-price">$52.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids11", "name": "Kids Fashion Set", "price": 52.99, "image": "upload/search_images/cCjjPoN85hi4.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 12 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/NBH9h8gpia1k.jpg"
+                alt="Premium Kids Wear"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Premium Kids Wear</h3>
+              <p class="product-price">$59.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "kids12", "name": "Premium Kids Wear", "price": 59.99, "image": "upload/search_images/NBH9h8gpia1k.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-modal-content">
+        <div class="cart-header">
+          <h3>Shopping Cart</h3>
+          <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <strong>Total: $<span id="cartTotal">0.00</span></strong>
+          </div>
+          <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Contact Us</h4>
+            <p><i class="fas fa-envelope"></i> saraphina_mbowura19@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +233 57 870 8102</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="men.html">Men's Wear</a></li>
+              <li><a href="women.html">Women's Wear</a></li>
+              <li><a href="kids.html">Kids' Wear</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Moonde's Collection. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

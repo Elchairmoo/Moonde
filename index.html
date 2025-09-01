@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moonde's Collection - Fashion for Everyone</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <img
+              src="moondes_collection_logo.png"
+              alt="Moonde's Collection"
+              class="logo-img"
+            />
+            <span class="logo-text">Moonde's Collection</span>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-desktop">
+            <ul class="nav-list">
+              <li><a href="index.html" class="nav-link active">Home</a></li>
+              <li><a href="men.html" class="nav-link">Men's Wear</a></li>
+              <li><a href="women.html" class="nav-link">Women's Wear</a></li>
+              <li><a href="kids.html" class="nav-link">Kids' Wear</a></li>
+              <li>
+                <a href="mens_shoes.html" class="nav-link">Men's Sneakers</a>
+              </li>
+              <li>
+                <a href="womens_heels.html" class="nav-link">Women's Heels</a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- User Actions -->
+          <div class="user-actions">
+            <div class="auth-links" id="authLinks">
+              <a href="login.html" class="auth-link">Login</a>
+              <a href="signup.html" class="auth-link">Sign Up</a>
+            </div>
+            <div class="user-welcome" id="userWelcome" style="display: none">
+              <span class="welcome-text"
+                >Welcome, <span id="userName"></span>!</span
+              >
+              <button class="logout-btn" id="logoutBtn">Logout</button>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count" id="cartCount">0</span>
+            </div>
+          </div>
+
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-menu-toggle" id="mobileMenuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+          <ul class="nav-mobile-list">
+            <li><a href="index.html" class="nav-mobile-link">Home</a></li>
+            <li><a href="men.html" class="nav-mobile-link">Men's Wear</a></li>
+            <li>
+              <a href="women.html" class="nav-mobile-link">Women's Wear</a>
+            </li>
+            <li><a href="kids.html" class="nav-mobile-link">Kids' Wear</a></li>
+            <li>
+              <a href="mens_shoes.html" class="nav-mobile-link"
+                >Men's Sneakers</a
+              >
+            </li>
+            <li>
+              <a href="womens_heels.html" class="nav-mobile-link"
+                >Women's Heels</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Welcome to Moonde's Collection</h1>
+        <p class="hero-subtitle">
+          Discover the latest fashion trends for men, women, and kids
+        </p>
+        <a href="#featured" class="cta-button">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="featured-categories" id="featured">
+      <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="categories-grid">
+          <div class="category-card">
+            <div class="category-image">
+              <img
+                src="upload/search_images/i1jMSrr3Kw5r.jpg"
+                alt="Men's Wear"
+              />
+            </div>
+            <div class="category-content">
+              <h3 class="category-title">Men's Wear</h3>
+              <p class="category-description">
+                Stylish and comfortable clothing for men
+              </p>
+              <a href="men.html" class="category-link">Shop Men's</a>
+            </div>
+          </div>
+
+          <div class="category-card">
+            <div class="category-image">
+              <img
+                src="upload/search_images/i4cGoHjRTGqQ.jpg"
+                alt="Women's Wear"
+              />
+            </div>
+            <div class="category-content">
+              <h3 class="category-title">Women's Wear</h3>
+              <p class="category-description">
+                Elegant and trendy fashion for women
+              </p>
+              <a href="women.html" class="category-link">Shop Women's</a>
+            </div>
+          </div>
+
+          <div class="category-card">
+            <div class="category-image">
+              <img
+                src="upload/search_images/KvdXt06cq0K4.jpg"
+                alt="Kids' Wear"
+              />
+            </div>
+            <div class="category-content">
+              <h3 class="category-title">Kids' Wear</h3>
+              <p class="category-description">
+                Fun and comfortable clothes for children
+              </p>
+              <a href="kids.html" class="category-link">Shop Kids'</a>
+            </div>
+          </div>
+
+          <div class="category-card">
+            <div class="category-image">
+              <img
+                src="upload/search_images/RIb712Moc77D.jpg"
+                alt="Men's Sneakers"
+              />
+            </div>
+            <div class="category-content">
+              <h3 class="category-title">Men's Sneakers</h3>
+              <p class="category-description">
+                Premium sneakers for active lifestyle
+              </p>
+              <a href="mens_shoes.html" class="category-link">Shop Sneakers</a>
+            </div>
+          </div>
+
+          <div class="category-card">
+            <div class="category-image">
+              <img
+                src="upload/search_images/Rqoz5bMTTCdi.jpg"
+                alt="Women's Heels"
+              />
+            </div>
+            <div class="category-content">
+              <h3 class="category-title">Women's Heels</h3>
+              <p class="category-description">
+                Elegant heels for every occasion
+              </p>
+              <a href="womens_heels.html" class="category-link">Shop Heels</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-modal-content">
+        <div class="cart-header">
+          <h3>Shopping Cart</h3>
+          <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <strong>Total: $<span id="cartTotal">0.00</span></strong>
+          </div>
+          <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Contact Us</h4>
+            <p><i class="fas fa-envelope"></i> saraphina_mbowura19@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +233 57 870 8102</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="men.html">Men's Wear</a></li>
+              <li><a href="women.html">Women's Wear</a></li>
+              <li><a href="kids.html">Kids' Wear</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Moonde's Collection. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

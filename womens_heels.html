@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Women's Heels - Moonde's Collection</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <img
+              src="moondes_collection_logo.png"
+              alt="Moonde's Collection"
+              class="logo-img"
+            />
+            <span class="logo-text">Moonde's Collection</span>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="nav-desktop">
+            <ul class="nav-list">
+              <li><a href="index.html" class="nav-link">Home</a></li>
+              <li><a href="men.html" class="nav-link">Men's Wear</a></li>
+              <li><a href="women.html" class="nav-link">Women's Wear</a></li>
+              <li><a href="kids.html" class="nav-link">Kids' Wear</a></li>
+              <li>
+                <a href="mens_shoes.html" class="nav-link">Men's Sneakers</a>
+              </li>
+              <li>
+                <a href="womens_heels.html" class="nav-link active"
+                  >Women's Heels</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <!-- User Actions -->
+          <div class="user-actions">
+            <div class="auth-links" id="authLinks">
+              <a href="login.html" class="auth-link">Login</a>
+              <a href="signup.html" class="auth-link">Sign Up</a>
+            </div>
+            <div class="user-welcome" id="userWelcome" style="display: none">
+              <span class="welcome-text"
+                >Welcome, <span id="userName"></span>!</span
+              >
+              <button class="logout-btn" id="logoutBtn">Logout</button>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count" id="cartCount">0</span>
+            </div>
+          </div>
+
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-menu-toggle" id="mobileMenuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+          <ul class="nav-mobile-list">
+            <li><a href="index.html" class="nav-mobile-link">Home</a></li>
+            <li><a href="men.html" class="nav-mobile-link">Men's Wear</a></li>
+            <li>
+              <a href="women.html" class="nav-mobile-link">Women's Wear</a>
+            </li>
+            <li><a href="kids.html" class="nav-mobile-link">Kids' Wear</a></li>
+            <li>
+              <a href="mens_shoes.html" class="nav-mobile-link"
+                >Men's Sneakers</a
+              >
+            </li>
+            <li>
+              <a href="womens_heels.html" class="nav-mobile-link"
+                >Women's Heels</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Women's Heels</h1>
+        <p class="page-subtitle">Elegant heels for every occasion</p>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/Rqoz5bMTTCdi.jpg"
+                alt="Nude Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Nude Heels</h3>
+              <p class="product-price">$89.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels1", "name": "Nude Heels", "price": 89.99, "image": "upload/search_images/Rqoz5bMTTCdi.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/Q4NHPTzpSTdB.jpg"
+                alt="Red Strappy Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Red Strappy Heels</h3>
+              <p class="product-price">$119.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels2", "name": "Red Strappy Heels", "price": 119.99, "image": "upload/search_images/Q4NHPTzpSTdB.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/hsKX154XVY7X.jpg"
+                alt="Metallic Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Metallic Heels</h3>
+              <p class="product-price">$99.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels3", "name": "Metallic Heels", "price": 99.99, "image": "upload/search_images/hsKX154XVY7X.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/1sWKygAkzCp4.jpg"
+                alt="Black High Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Black High Heels</h3>
+              <p class="product-price">$109.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels4", "name": "Black High Heels", "price": 109.99, "image": "upload/search_images/1sWKygAkzCp4.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/duWAEltrvEEa.jpeg"
+                alt="Elegant Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Elegant Heels</h3>
+              <p class="product-price">$129.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels5", "name": "Elegant Heels", "price": 129.99, "image": "upload/search_images/duWAEltrvEEa.jpeg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/1t5gjmQFlHK1.jpeg"
+                alt="Stylish Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Stylish Heels</h3>
+              <p class="product-price">$95.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels6", "name": "Stylish Heels", "price": 95.99, "image": "upload/search_images/1t5gjmQFlHK1.jpeg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/199KlwrcofQX.jpeg"
+                alt="Classic Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Classic Heels</h3>
+              <p class="product-price">$85.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels7", "name": "Classic Heels", "price": 85.99, "image": "upload/search_images/199KlwrcofQX.jpeg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/xGcLBLsxO0sn.jpeg"
+                alt="Designer Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Designer Heels</h3>
+              <p class="product-price">$149.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels8", "name": "Designer Heels", "price": 149.99, "image": "upload/search_images/xGcLBLsxO0sn.jpeg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 9 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/Rqoz5bMTTCdi.jpg"
+                alt="Beige Pumps"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Beige Pumps</h3>
+              <p class="product-price">$79.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels9", "name": "Beige Pumps", "price": 79.99, "image": "upload/search_images/Rqoz5bMTTCdi.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 10 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/Q4NHPTzpSTdB.jpg"
+                alt="Red Statement Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Red Statement Heels</h3>
+              <p class="product-price">$135.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels10", "name": "Red Statement Heels", "price": 135.99, "image": "upload/search_images/Q4NHPTzpSTdB.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 11 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/hsKX154XVY7X.jpg"
+                alt="Shimmer Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Shimmer Heels</h3>
+              <p class="product-price">$115.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels11", "name": "Shimmer Heels", "price": 115.99, "image": "upload/search_images/hsKX154XVY7X.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 12 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="upload/search_images/1sWKygAkzCp4.jpg"
+                alt="Premium Black Heels"
+              />
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Premium Black Heels</h3>
+              <p class="product-price">$159.99</p>
+              <button
+                class="add-to-cart-btn"
+                data-product='{"id": "heels12", "name": "Premium Black Heels", "price": 159.99, "image": "upload/search_images/1sWKygAkzCp4.jpg"}'
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+      <div class="cart-modal-content">
+        <div class="cart-header">
+          <h3>Shopping Cart</h3>
+          <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+          <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <strong>Total: $<span id="cartTotal">0.00</span></strong>
+          </div>
+          <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>Contact Us</h4>
+            <p><i class="fas fa-envelope"></i> saraphina_mbowura19@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +233 57 870 8102</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="men.html">Men's Wear</a></li>
+              <li><a href="women.html">Women's Wear</a></li>
+              <li><a href="kids.html">Kids' Wear</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Moonde's Collection. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
